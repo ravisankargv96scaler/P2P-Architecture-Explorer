@@ -1,5 +1,5 @@
 {
-  "name": "t4-P2P Architecture Explorer",
+  "name": "28-P2P Architecture Explorer",
   "description": "An interactive educational application demonstrating the core concepts of Peer-to-Peer networks, including unstructured flooding, DHTs, and BitTorrent protocols.",
   "requestFramePermissions": []
 }
